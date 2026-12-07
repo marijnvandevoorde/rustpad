@@ -197,7 +197,7 @@ async fn test_list_with_access() -> Result<()> {
                 h
             },
             &claims("owner@example.com"),
-            &EncodingKey::from_secret(JWKS.as_bytes()),
+            &EncodingKey::from_secret(JWKS.as_bytes())?,
         )?,
         // Not a token at all.
         "garbage".to_string(),
