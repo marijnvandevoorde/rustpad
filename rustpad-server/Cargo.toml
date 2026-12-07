@@ -10,7 +10,7 @@ bytecount = "0.6.9"
 dashmap = "6.1"
 dotenvy = "0.15.7"
 futures = "0.3.34"
-jsonwebtoken = { version = "11.1", features = ["rust_crypto"] }
+jsonwebtoken = { version = "12.0", features = ["rust_crypto"] }
 log = "0.4.34"
 operational-transform = { version = "0.6.1", features = ["serde"] }
 parking_lot = "0.13.0"
