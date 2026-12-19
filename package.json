@@ -25,7 +25,7 @@
     "use-local-storage-state": "^20.0.0"
   },
   "devDependencies": {
-    "@trivago/prettier-plugin-sort-imports": "^6.0.3",
+    "@trivago/prettier-plugin-sort-imports": "^7.0.0",
     "@types/lodash.debounce": "^4.0.9",
     "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",
@@ -37,7 +37,6 @@
     "vite-plugin-wasm": "^3.6.0"
   },
   "overrides": {
-    "dompurify": "^3.5.0",
-    "minimatch": "^11.0.8"
+    "dompurify": "^3.5.0"
   }
 }
