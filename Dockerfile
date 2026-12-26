@@ -9,7 +9,7 @@ RUN cargo build --release
 # The WebAssembly and frontend stages produce platform-independent files, so
 # they run on the build machine's own platform.
 FROM --platform=$BUILDPLATFORM docker.io/library/rust:1.100-alpine AS wasm
-ARG WASM_PACK_VERSION=0.15.0
+ARG WASM_PACK_VERSION=0.15.2
 WORKDIR /home/rust/src
 RUN apk --no-cache add curl musl-dev \
     && rustup target add wasm32-unknown-unknown \
